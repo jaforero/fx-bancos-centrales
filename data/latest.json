@@ -164,13 +164,13 @@
         "legal_basis": "Resolução BCB nº 45/2020 (metodología PTAX; reemplazó la Circular 3.506/2010)"
       },
       "method": "official",
-      "value": 5.5501,
-      "date": "2026-11-30",
-      "days_since_official": 1,
-      "prev_value": 5.543,
-      "prev_date": "2026-11-27",
-      "change_abs": 0.0071,
-      "change_pct": 0.1281,
+      "value": 5.5686,
+      "date": "2026-12-01",
+      "days_since_official": 0,
+      "prev_value": 5.5501,
+      "prev_date": "2026-11-30",
+      "change_abs": 0.0185,
+      "change_pct": 0.3333,
       "status": "ok"
     },
     "usd_clp_obs": {

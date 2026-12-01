@@ -5620,10 +5620,10 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-01"
-      last_official_date: "2026-11-30"
+      last_official_date: "2026-12-01"
       observations: 2526
-      official_observations: 1734
-      filled_observations: 792
+      official_observations: 1735
+      filled_observations: 791
     - id: "usd_clp_obs"
       status: "ok"
       first_date: "2020-01-02"
