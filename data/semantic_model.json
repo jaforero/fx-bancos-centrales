@@ -7939,7 +7939,7 @@
     "provider_count": 8,
     "date_range": {
       "first": "2020-01-01",
-      "last": "2026-12-03"
+      "last": "2026-12-04"
     },
     "status_counts": {
       "ok": 31
@@ -7950,19 +7950,19 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1740,
-        "filled_observations": 787
+        "official_observations": 1741,
+        "filled_observations": 786
       },
       {
         "id": "usd_mxn_liq",
         "status": "ok",
         "first_date": "2020-01-01",
-        "last_date": "2026-12-03",
-        "last_official_date": "2026-12-03",
-        "observations": 2529,
-        "official_observations": 2529,
+        "last_date": "2026-12-04",
+        "last_official_date": "2026-12-04",
+        "observations": 2530,
+        "official_observations": 2530,
         "filled_observations": 0
       },
       {
@@ -7990,23 +7990,33 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1680,
-        "filled_observations": 847
+        "official_observations": 1681,
+        "filled_observations": 846
       },
       {
         "id": "usd_brl_ptax",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1735,
-        "filled_observations": 792
+        "official_observations": 1736,
+        "filled_observations": 791
       },
       {
         "id": "usd_clp_obs",
+        "status": "ok",
+        "first_date": "2020-01-02",
+        "last_date": "2026-12-03",
+        "last_official_date": "2026-12-03",
+        "observations": 2528,
+        "official_observations": 1727,
+        "filled_observations": 801
+      },
+      {
+        "id": "usd_clp_obs_mkt",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
@@ -8016,34 +8026,24 @@
         "filled_observations": 801
       },
       {
-        "id": "usd_clp_obs_mkt",
-        "status": "ok",
-        "first_date": "2020-01-02",
-        "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
-        "observations": 2527,
-        "official_observations": 1725,
-        "filled_observations": 802
-      },
-      {
         "id": "usd_uyu_interbank",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1720,
-        "filled_observations": 807
+        "official_observations": 1721,
+        "filled_observations": 806
       },
       {
         "id": "usd_pen_interbank",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1726,
-        "filled_observations": 801
+        "official_observations": 1727,
+        "filled_observations": 800
       },
       {
         "id": "mxn_cop_cross",
@@ -8060,10 +8060,10 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1646,
-        "filled_observations": 881
+        "official_observations": 1647,
+        "filled_observations": 880
       },
       {
         "id": "ars_cop_cross",
@@ -8080,10 +8080,10 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1697,
-        "filled_observations": 830
+        "official_observations": 1698,
+        "filled_observations": 829
       },
       {
         "id": "brl_cop_cross",
@@ -8100,20 +8100,20 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1647,
-        "filled_observations": 880
+        "official_observations": 1648,
+        "filled_observations": 879
       },
       {
         "id": "mxn_clp_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1682,
-        "filled_observations": 845
+        "official_observations": 1683,
+        "filled_observations": 844
       },
       {
         "id": "clp_cop_cross",
@@ -8130,30 +8130,30 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1635,
-        "filled_observations": 892
+        "official_observations": 1636,
+        "filled_observations": 891
       },
       {
         "id": "brl_clp_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1678,
-        "filled_observations": 849
+        "official_observations": 1679,
+        "filled_observations": 848
       },
       {
         "id": "mxn_uyu_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1688,
-        "filled_observations": 839
+        "official_observations": 1689,
+        "filled_observations": 838
       },
       {
         "id": "uyu_cop_cross",
@@ -8170,90 +8170,90 @@
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1643,
-        "filled_observations": 884
+        "official_observations": 1644,
+        "filled_observations": 883
       },
       {
         "id": "brl_uyu_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1693,
-        "filled_observations": 834
+        "official_observations": 1694,
+        "filled_observations": 833
       },
       {
         "id": "uyu_clp_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-12-01",
+        "last_official_date": "2026-12-02",
         "observations": 2527,
-        "official_observations": 1668,
-        "filled_observations": 859
+        "official_observations": 1669,
+        "filled_observations": 858
       },
       {
         "id": "pen_mxn_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1689,
-        "filled_observations": 838
+        "official_observations": 1690,
+        "filled_observations": 837
       },
       {
         "id": "pen_cop_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1596,
-        "filled_observations": 931
+        "official_observations": 1597,
+        "filled_observations": 930
       },
       {
         "id": "pen_ars_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1636,
-        "filled_observations": 891
+        "official_observations": 1637,
+        "filled_observations": 890
       },
       {
         "id": "pen_brl_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1677,
-        "filled_observations": 850
+        "official_observations": 1678,
+        "filled_observations": 849
       },
       {
         "id": "pen_clp_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1680,
-        "filled_observations": 847
+        "official_observations": 1681,
+        "filled_observations": 846
       },
       {
         "id": "pen_uyu_cross",
         "status": "ok",
         "first_date": "2020-01-02",
         "last_date": "2026-12-02",
-        "last_official_date": "2026-11-30",
+        "last_official_date": "2026-12-01",
         "observations": 2527,
-        "official_observations": 1670,
-        "filled_observations": 857
+        "official_observations": 1671,
+        "filled_observations": 856
       }
     ]
   }
