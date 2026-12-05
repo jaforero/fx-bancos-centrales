@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2.0",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "overall_status": "ok",
   "series": {
     "usd_mxn_fix": {
@@ -18,13 +18,13 @@
         "docs_url": "https://www.banxico.org.mx/SieAPIRest/service/v1/"
       },
       "method": "official",
-      "value": 19.6772,
-      "date": "2026-12-03",
+      "value": 19.7427,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 19.6127,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0645,
-      "change_pct": 0.3289,
+      "prev_value": 19.6772,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.0655,
+      "change_pct": 0.3329,
       "status": "ok"
     },
     "usd_mxn_liq": {
@@ -42,16 +42,16 @@
         "docs_url": "https://www.banxico.org.mx/SieAPIRest/service/v1/"
       },
       "method": "official",
-      "value": 19.6533,
-      "date": "2026-12-03",
+      "value": 19.6127,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 19.7268,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.0735,
-      "change_pct": -0.3726,
+      "prev_value": 19.6533,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.0406,
+      "change_pct": -0.2066,
       "next": {
-        "date": "2026-12-04",
-        "value": 19.6127
+        "date": "2026-12-05",
+        "value": 19.6772
       },
       "status": "ok"
     },
@@ -80,16 +80,16 @@
         "fallback_used": true
       },
       "method": "official",
-      "value": 3468.37,
-      "date": "2026-12-03",
+      "value": 3517.43,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 3490.6,
-      "prev_date": "2026-12-02",
-      "change_abs": -22.23,
-      "change_pct": -0.6369,
+      "prev_value": 3468.37,
+      "prev_date": "2026-12-03",
+      "change_abs": 49.06,
+      "change_pct": 1.4145,
       "next": {
-        "date": "2026-12-04",
-        "value": 3517.43
+        "date": "2026-12-05",
+        "value": 3523.12
       },
       "status": "ok"
     },
@@ -118,13 +118,13 @@
         "fallback_used": true
       },
       "method": "official",
-      "value": 3517.43,
-      "date": "2026-12-03",
+      "value": 3523.12,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 3468.37,
-      "prev_date": "2026-12-02",
-      "change_abs": 49.06,
-      "change_pct": 1.4145,
+      "prev_value": 3517.43,
+      "prev_date": "2026-12-03",
+      "change_abs": 5.69,
+      "change_pct": 0.1618,
       "status": "ok"
     },
     "usd_ars_a3500": {
@@ -142,13 +142,13 @@
         "docs_url": "https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/estadisticascambiarias-v1.pdf"
       },
       "method": "official",
-      "value": 1618.8328,
-      "date": "2026-12-03",
+      "value": 1619.0835,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 1617.5855,
-      "prev_date": "2026-12-02",
-      "change_abs": 1.2473,
-      "change_pct": 0.0771,
+      "prev_value": 1618.8328,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.2507,
+      "change_pct": 0.0155,
       "status": "ok"
     },
     "usd_brl_ptax": {
@@ -168,13 +168,13 @@
         "legal_basis": "Resolução BCB nº 45/2020 (metodología PTAX; reemplazó la Circular 3.506/2010)"
       },
       "method": "official",
-      "value": 5.6065,
-      "date": "2026-12-03",
+      "value": 5.6934,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 5.5912,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0153,
-      "change_pct": 0.2736,
+      "prev_value": 5.6065,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.0869,
+      "change_pct": 1.55,
       "status": "ok"
     },
     "usd_clp_obs": {
@@ -194,16 +194,16 @@
         "legal_basis": "Compendio de Normas de Cambios Internacionales, Capítulo I, sección VII"
       },
       "method": "official",
-      "value": 1024.61,
-      "date": "2026-12-03",
+      "value": 1026.1,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 1031.93,
-      "prev_date": "2026-12-02",
-      "change_abs": -7.32,
-      "change_pct": -0.7094,
+      "prev_value": 1024.61,
+      "prev_date": "2026-12-03",
+      "change_abs": 1.49,
+      "change_pct": 0.1454,
       "next": {
-        "date": "2026-12-04",
-        "value": 1026.1
+        "date": "2026-12-07",
+        "value": 1035.9
       },
       "status": "ok"
     },
@@ -224,13 +224,13 @@
         "legal_basis": "Compendio de Normas de Cambios Internacionales, Capítulo I, sección VII"
       },
       "method": "official",
-      "value": 1026.1,
-      "date": "2026-12-03",
+      "value": 1035.9,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 1024.61,
-      "prev_date": "2026-12-02",
-      "change_abs": 1.49,
-      "change_pct": 0.1454,
+      "prev_value": 1026.1,
+      "prev_date": "2026-12-03",
+      "change_abs": 9.8,
+      "change_pct": 0.9551,
       "status": "ok"
     },
     "usd_uyu_interbank": {
@@ -249,13 +249,13 @@
         "authority": "Banco Central del Uruguay: publica la cotización interbancaria (promedio de las operaciones del día en BEVSA)"
       },
       "method": "official",
-      "value": 41.112,
-      "date": "2026-12-03",
+      "value": 41.233,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 40.916,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.196,
-      "change_pct": 0.479,
+      "prev_value": 41.112,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.121,
+      "change_pct": 0.2943,
       "status": "ok"
     },
     "usd_pen_interbank": {
@@ -274,13 +274,13 @@
         "authority": "Banco Central de Reserva del Perú: publica en BCRPData el tipo de cambio interbancario (valor diario)"
       },
       "method": "official",
-      "value": 3.47342857142857,
-      "date": "2026-12-02",
+      "value": 3.474,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 3.47207142857143,
-      "prev_date": "2026-12-01",
-      "change_abs": 0.001357,
-      "change_pct": 0.0391,
+      "prev_value": 3.47342857142857,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.000571,
+      "change_pct": 0.0165,
       "status": "ok"
     },
     "mxn_cop_cross": {
@@ -295,13 +295,13 @@
         "usd_cop_trm_mkt",
         "usd_mxn_fix"
       ],
-      "value": 178.7566,
-      "date": "2026-12-03",
+      "value": 178.4518,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 176.8431,
-      "prev_date": "2026-12-02",
-      "change_abs": 1.9135,
-      "change_pct": 1.082,
+      "prev_value": 178.7566,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.3048,
+      "change_pct": -0.1705,
       "status": "ok"
     },
     "mxn_ars_cross": {
@@ -316,13 +316,13 @@
         "usd_ars_a3500",
         "usd_mxn_fix"
       ],
-      "value": 82.2695,
-      "date": "2026-12-03",
+      "value": 82.0092,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 82.4764,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.2069,
-      "change_pct": -0.2509,
+      "prev_value": 82.2695,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.2603,
+      "change_pct": -0.3164,
       "status": "ok"
     },
     "ars_cop_cross": {
@@ -337,13 +337,13 @@
         "usd_cop_trm_mkt",
         "usd_ars_a3500"
       ],
-      "value": 2.1728,
-      "date": "2026-12-03",
+      "value": 2.176,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 2.1442,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0286,
-      "change_pct": 1.3338,
+      "prev_value": 2.1728,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.0032,
+      "change_pct": 0.1473,
       "status": "ok"
     },
     "brl_mxn_cross": {
@@ -358,13 +358,13 @@
         "usd_mxn_fix",
         "usd_brl_ptax"
       ],
-      "value": 3.5097,
-      "date": "2026-12-03",
+      "value": 3.4676,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 3.5078,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0019,
-      "change_pct": 0.0542,
+      "prev_value": 3.5097,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.0421,
+      "change_pct": -1.1995,
       "status": "ok"
     },
     "brl_cop_cross": {
@@ -379,13 +379,13 @@
         "usd_cop_trm_mkt",
         "usd_brl_ptax"
       ],
-      "value": 627.3843,
-      "date": "2026-12-03",
+      "value": 618.8077,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 620.3266,
-      "prev_date": "2026-12-02",
-      "change_abs": 7.0577,
-      "change_pct": 1.1377,
+      "prev_value": 627.3843,
+      "prev_date": "2026-12-03",
+      "change_abs": -8.5766,
+      "change_pct": -1.367,
       "status": "ok"
     },
     "brl_ars_cross": {
@@ -400,13 +400,13 @@
         "usd_ars_a3500",
         "usd_brl_ptax"
       ],
-      "value": 288.7421,
-      "date": "2026-12-03",
+      "value": 284.379,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 289.3092,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.5671,
-      "change_pct": -0.196,
+      "prev_value": 288.7421,
+      "prev_date": "2026-12-03",
+      "change_abs": -4.3631,
+      "change_pct": -1.5111,
       "status": "ok"
     },
     "mxn_clp_cross": {
@@ -421,13 +421,13 @@
         "usd_clp_obs_mkt",
         "usd_mxn_fix"
       ],
-      "value": 52.1466,
-      "date": "2026-12-03",
+      "value": 52.47,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 52.2422,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.0956,
-      "change_pct": -0.183,
+      "prev_value": 52.1466,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.3234,
+      "change_pct": 0.6202,
       "status": "ok"
     },
     "clp_cop_cross": {
@@ -442,13 +442,13 @@
         "usd_cop_trm_mkt",
         "usd_clp_obs_mkt"
       ],
-      "value": 3.428,
-      "date": "2026-12-03",
+      "value": 3.401,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 3.3851,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0429,
-      "change_pct": 1.2673,
+      "prev_value": 3.428,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.027,
+      "change_pct": -0.7876,
       "status": "ok"
     },
     "clp_ars_cross": {
@@ -463,13 +463,13 @@
         "usd_ars_a3500",
         "usd_clp_obs_mkt"
       ],
-      "value": 1.577656,
-      "date": "2026-12-03",
+      "value": 1.562973,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 1.578733,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.001077,
-      "change_pct": -0.0682,
+      "prev_value": 1.577656,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.014683,
+      "change_pct": -0.9307,
       "status": "ok"
     },
     "brl_clp_cross": {
@@ -484,13 +484,13 @@
         "usd_clp_obs_mkt",
         "usd_brl_ptax"
       ],
-      "value": 183.0197,
-      "date": "2026-12-03",
+      "value": 181.9475,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 183.254,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.2343,
-      "change_pct": -0.1279,
+      "prev_value": 183.0197,
+      "prev_date": "2026-12-03",
+      "change_abs": -1.0722,
+      "change_pct": -0.5858,
       "status": "ok"
     },
     "mxn_uyu_cross": {
@@ -505,13 +505,13 @@
         "usd_uyu_interbank",
         "usd_mxn_fix"
       ],
-      "value": 2.0893,
-      "date": "2026-12-03",
+      "value": 2.0885,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 2.0862,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.0031,
-      "change_pct": 0.1486,
+      "prev_value": 2.0893,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.0008,
+      "change_pct": -0.0383,
       "status": "ok"
     },
     "uyu_cop_cross": {
@@ -526,13 +526,13 @@
         "usd_cop_trm_mkt",
         "usd_uyu_interbank"
       ],
-      "value": 85.5573,
-      "date": "2026-12-03",
+      "value": 85.4442,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 84.7681,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.7892,
-      "change_pct": 0.931,
+      "prev_value": 85.5573,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.1131,
+      "change_pct": -0.1322,
       "status": "ok"
     },
     "uyu_ars_cross": {
@@ -547,13 +547,13 @@
         "usd_ars_a3500",
         "usd_uyu_interbank"
       ],
-      "value": 39.3762,
-      "date": "2026-12-03",
+      "value": 39.2667,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 39.5343,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.1581,
-      "change_pct": -0.3999,
+      "prev_value": 39.3762,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.1095,
+      "change_pct": -0.2781,
       "status": "ok"
     },
     "brl_uyu_cross": {
@@ -568,13 +568,13 @@
         "usd_uyu_interbank",
         "usd_brl_ptax"
       ],
-      "value": 7.3329,
-      "date": "2026-12-03",
+      "value": 7.2422,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 7.3179,
-      "prev_date": "2026-12-02",
-      "change_abs": 0.015,
-      "change_pct": 0.205,
+      "prev_value": 7.3329,
+      "prev_date": "2026-12-03",
+      "change_abs": -0.0907,
+      "change_pct": -1.2369,
       "status": "ok"
     },
     "uyu_clp_cross": {
@@ -589,13 +589,13 @@
         "usd_clp_obs_mkt",
         "usd_uyu_interbank"
       ],
-      "value": 24.9586,
-      "date": "2026-12-03",
+      "value": 25.1231,
+      "date": "2026-12-04",
       "days_since_official": 0,
-      "prev_value": 25.0418,
-      "prev_date": "2026-12-02",
-      "change_abs": -0.0832,
-      "change_pct": -0.3322,
+      "prev_value": 24.9586,
+      "prev_date": "2026-12-03",
+      "change_abs": 0.1645,
+      "change_pct": 0.6591,
       "status": "ok"
     },
     "pen_mxn_cross": {
@@ -610,13 +610,13 @@
         "usd_mxn_fix",
         "usd_pen_interbank"
       ],
-      "value": 5.6465,
-      "date": "2026-12-02",
+      "value": 5.6641,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 5.6604,
-      "prev_date": "2026-12-01",
-      "change_abs": -0.0139,
-      "change_pct": -0.2456,
+      "prev_value": 5.6465,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.0176,
+      "change_pct": 0.3117,
       "status": "ok"
     },
     "pen_cop_cross": {
@@ -631,13 +631,13 @@
         "usd_cop_trm_mkt",
         "usd_pen_interbank"
       ],
-      "value": 998.5436,
-      "date": "2026-12-02",
+      "value": 1012.5014,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 1005.3365,
-      "prev_date": "2026-12-01",
-      "change_abs": -6.7929,
-      "change_pct": -0.6757,
+      "prev_value": 998.5436,
+      "prev_date": "2026-12-02",
+      "change_abs": 13.9578,
+      "change_pct": 1.3978,
       "status": "ok"
     },
     "pen_ars_cross": {
@@ -652,13 +652,13 @@
         "usd_ars_a3500",
         "usd_pen_interbank"
       ],
-      "value": 465.7028,
-      "date": "2026-12-02",
+      "value": 465.9853,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 466.3632,
-      "prev_date": "2026-12-01",
-      "change_abs": -0.6604,
-      "change_pct": -0.1416,
+      "prev_value": 465.7028,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.2825,
+      "change_pct": 0.0607,
       "status": "ok"
     },
     "pen_brl_cross": {
@@ -673,13 +673,13 @@
         "usd_brl_ptax",
         "usd_pen_interbank"
       ],
-      "value": 1.6097,
-      "date": "2026-12-02",
+      "value": 1.6138,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 1.6038,
-      "prev_date": "2026-12-01",
-      "change_abs": 0.0059,
-      "change_pct": 0.3679,
+      "prev_value": 1.6097,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.0041,
+      "change_pct": 0.2547,
       "status": "ok"
     },
     "pen_clp_cross": {
@@ -694,13 +694,13 @@
         "usd_clp_obs_mkt",
         "usd_pen_interbank"
       ],
-      "value": 294.9852,
-      "date": "2026-12-02",
+      "value": 295.3656,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 297.2087,
-      "prev_date": "2026-12-01",
-      "change_abs": -2.2235,
-      "change_pct": -0.7481,
+      "prev_value": 294.9852,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.3804,
+      "change_pct": 0.129,
       "status": "ok"
     },
     "pen_uyu_cross": {
@@ -715,13 +715,13 @@
         "usd_uyu_interbank",
         "usd_pen_interbank"
       ],
-      "value": 11.7797,
-      "date": "2026-12-02",
+      "value": 11.8342,
+      "date": "2026-12-03",
       "days_since_official": 1,
-      "prev_value": 11.7837,
-      "prev_date": "2026-12-01",
-      "change_abs": -0.004,
-      "change_pct": -0.0339,
+      "prev_value": 11.7797,
+      "prev_date": "2026-12-02",
+      "change_abs": 0.0545,
+      "change_pct": 0.4627,
       "status": "ok"
     }
   }
