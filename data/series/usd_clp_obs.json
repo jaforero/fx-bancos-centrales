@@ -2551,6 +2551,7 @@
     {"date": "2026-12-03", "value": 1024.61, "filled": false},
     {"date": "2026-12-04", "value": 1026.1, "filled": false},
     {"date": "2026-12-05", "value": 1026.1, "filled": true},
+    {"date": "2026-12-06", "value": 1026.1, "filled": true},
     {"date": "2026-12-07", "value": 1035.9, "filled": false}
   ]
 }
