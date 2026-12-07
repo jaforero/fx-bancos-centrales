@@ -13,7 +13,7 @@
     "usd_pen_interbank"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-06",
+  "last_date": "2026-12-07",
   "last_official_date": "2026-12-03",
   "observations": [
     {"date": "2020-01-02", "value": 5.7163, "filled": false},
@@ -2546,6 +2546,7 @@
     {"date": "2026-12-03", "value": 5.6641, "filled": false},
     {"date": "2026-12-04", "value": 5.683, "filled": true},
     {"date": "2026-12-05", "value": 5.683, "filled": true},
-    {"date": "2026-12-06", "value": 5.683, "filled": true}
+    {"date": "2026-12-06", "value": 5.683, "filled": true},
+    {"date": "2026-12-07", "value": 5.683, "filled": true}
   ]
 }
