@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2.0",
   "config_version": "1.10.0",
-  "generated_at": "2026-12-10T08:27:50+00:00",
-  "as_of": "2026-12-10",
-  "overall_status": "ok",
-  "data_hash": "b4cb1224ec57b2534994ff786d7e84f88f5e6fdc94e92516fb892ed76e119374",
+  "generated_at": "2026-12-11T09:48:31+00:00",
+  "as_of": "2026-12-11",
+  "overall_status": "degraded",
+  "data_hash": "80a6c5fbd1b86705724b4d3b5afa77327e6e2c6cea44516698f7005465218c79",
   "series_status": {
     "ars_cop_cross": "ok",
     "brl_ars_cross": "ok",
@@ -18,7 +18,7 @@
     "mxn_clp_cross": "ok",
     "mxn_cop_cross": "ok",
     "mxn_uyu_cross": "ok",
-    "pen_ars_cross": "ok",
+    "pen_ars_cross": "stale",
     "pen_brl_cross": "ok",
     "pen_clp_cross": "ok",
     "pen_cop_cross": "ok",

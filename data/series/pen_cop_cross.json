@@ -13,8 +13,8 @@
     "usd_pen_interbank"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-09",
-  "last_official_date": "2026-12-04",
+  "last_date": "2026-12-11",
+  "last_official_date": "2026-12-07",
   "observations": [
     {"date": "2020-01-02", "value": 986.5877, "filled": false},
     {"date": "2020-01-03", "value": 984.9185, "filled": false},
@@ -2547,8 +2547,10 @@
     {"date": "2026-12-04", "value": 1013.3476, "filled": false},
     {"date": "2026-12-05", "value": 1013.3476, "filled": true},
     {"date": "2026-12-06", "value": 1013.3476, "filled": true},
-    {"date": "2026-12-07", "value": 1003.9709, "filled": true},
-    {"date": "2026-12-08", "value": 1003.9709, "filled": true},
-    {"date": "2026-12-09", "value": 1002.7773, "filled": true}
+    {"date": "2026-12-07", "value": 1006.5144, "filled": false},
+    {"date": "2026-12-08", "value": 1006.5144, "filled": true},
+    {"date": "2026-12-09", "value": 1005.3177, "filled": true},
+    {"date": "2026-12-10", "value": 1018.1669, "filled": true},
+    {"date": "2026-12-11", "value": 1018.1669, "filled": true}
   ]
 }
