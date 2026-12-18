@@ -13,7 +13,7 @@
     "usd_uyu_interbank"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-17",
+  "last_date": "2026-12-18",
   "last_official_date": "2026-12-17",
   "observations": [
     {"date": "2020-01-02", "value": 1.6104, "filled": false},
@@ -2557,6 +2557,7 @@
     {"date": "2026-12-14", "value": 39.2014, "filled": false},
     {"date": "2026-12-15", "value": 38.9412, "filled": false},
     {"date": "2026-12-16", "value": 38.8068, "filled": false},
-    {"date": "2026-12-17", "value": 38.9127, "filled": false}
+    {"date": "2026-12-17", "value": 38.9127, "filled": false},
+    {"date": "2026-12-18", "value": 38.9127, "filled": true}
   ]
 }
