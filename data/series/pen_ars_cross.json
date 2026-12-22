@@ -14,7 +14,7 @@
   ],
   "first_date": "2020-01-02",
   "last_date": "2026-12-21",
-  "last_official_date": "2026-12-17",
+  "last_official_date": "2026-12-18",
   "observations": [
     {"date": "2020-01-02", "value": 18.1197, "filled": false},
     {"date": "2020-01-03", "value": 18.0657, "filled": false},
@@ -2558,9 +2558,9 @@
     {"date": "2026-12-15", "value": 468.2128, "filled": false},
     {"date": "2026-12-16", "value": 466.1903, "filled": false},
     {"date": "2026-12-17", "value": 466.1036, "filled": false},
-    {"date": "2026-12-18", "value": 467.6203, "filled": true},
-    {"date": "2026-12-19", "value": 467.6203, "filled": true},
-    {"date": "2026-12-20", "value": 467.6203, "filled": true},
-    {"date": "2026-12-21", "value": 467.6203, "filled": true}
+    {"date": "2026-12-18", "value": 466.9572, "filled": false},
+    {"date": "2026-12-19", "value": 466.9572, "filled": true},
+    {"date": "2026-12-20", "value": 466.9572, "filled": true},
+    {"date": "2026-12-21", "value": 468.3815, "filled": true}
   ]
 }
