@@ -13,7 +13,7 @@
     "usd_brl_ptax"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_official_date": "2026-12-24",
   "observations": [
     {"date": "2020-01-02", "value": 9.2423, "filled": false},
@@ -2564,6 +2564,7 @@
     {"date": "2026-12-21", "value": 7.2963, "filled": false},
     {"date": "2026-12-22", "value": 7.3195, "filled": false},
     {"date": "2026-12-23", "value": 7.3121, "filled": false},
-    {"date": "2026-12-24", "value": 7.2738, "filled": false}
+    {"date": "2026-12-24", "value": 7.2738, "filled": false},
+    {"date": "2026-12-25", "value": 7.2738, "filled": true}
   ]
 }

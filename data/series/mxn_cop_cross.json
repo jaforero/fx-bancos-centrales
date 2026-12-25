@@ -13,7 +13,7 @@
     "usd_mxn_fix"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-24",
+  "last_date": "2026-12-25",
   "last_official_date": "2026-12-24",
   "observations": [
     {"date": "2020-01-02", "value": 172.5925, "filled": false},
@@ -2564,6 +2564,7 @@
     {"date": "2026-12-21", "value": 170.7589, "filled": false},
     {"date": "2026-12-22", "value": 173.9481, "filled": false},
     {"date": "2026-12-23", "value": 173.3493, "filled": false},
-    {"date": "2026-12-24", "value": 170.601, "filled": false}
+    {"date": "2026-12-24", "value": 170.601, "filled": false},
+    {"date": "2026-12-25", "value": 170.601, "filled": true}
   ]
 }
