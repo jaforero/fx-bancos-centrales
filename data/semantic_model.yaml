@@ -5574,8 +5574,7 @@ coverage:
     first: "2020-01-01"
     last: "2026-12-29"
   status_counts:
-    "error:provider": 7
-    ok: 24
+    ok: 31
   series:
     - id: "usd_mxn_fix"
       status: "ok"
@@ -5650,7 +5649,7 @@ coverage:
       official_observations: 1737
       filled_observations: 813
     - id: "usd_pen_interbank"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5778,7 +5777,7 @@ coverage:
       official_observations: 1684
       filled_observations: 866
     - id: "pen_mxn_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5786,7 +5785,7 @@ coverage:
       official_observations: 1704
       filled_observations: 846
     - id: "pen_cop_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5794,7 +5793,7 @@ coverage:
       official_observations: 1611
       filled_observations: 939
     - id: "pen_ars_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5802,7 +5801,7 @@ coverage:
       official_observations: 1650
       filled_observations: 900
     - id: "pen_brl_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5810,7 +5809,7 @@ coverage:
       official_observations: 1692
       filled_observations: 858
     - id: "pen_clp_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"
@@ -5818,7 +5817,7 @@ coverage:
       official_observations: 1695
       filled_observations: 855
     - id: "pen_uyu_cross"
-      status: "error:provider"
+      status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-25"
       last_official_date: "2026-12-23"

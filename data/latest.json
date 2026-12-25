@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "as_of": "2026-12-25",
-  "overall_status": "degraded",
+  "overall_status": "ok",
   "series": {
     "usd_mxn_fix": {
       "pair": "USD-MXN",
@@ -277,8 +277,7 @@
       "prev_date": "2026-12-22",
       "change_abs": 0.005429,
       "change_pct": 0.1555,
-      "status": "error:provider",
-      "error": "BCRP: página de verificación del firewall Imperva Incapsula en lugar de JSON tras 4 intentos en https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04638PD/json/2026-12-08/2026-12-25/esp. Si ocurre solo desde GitHub Actions, el firewall del BCRP está bloqueando al ejecutor; si ocurre siempre, revisa el código de serie y el rango de fechas de la consulta."
+      "status": "ok"
     },
     "mxn_cop_cross": {
       "pair": "MXN-COP",
@@ -614,8 +613,7 @@
       "prev_date": "2026-12-22",
       "change_abs": -0.0251,
       "change_pct": -0.4388,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     },
     "pen_cop_cross": {
       "pair": "PEN-COP",
@@ -636,8 +634,7 @@
       "prev_date": "2026-12-22",
       "change_abs": -7.7817,
       "change_pct": -0.7821,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     },
     "pen_ars_cross": {
       "pair": "PEN-ARS",
@@ -658,8 +655,7 @@
       "prev_date": "2026-12-22",
       "change_abs": -0.2912,
       "change_pct": -0.0624,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     },
     "pen_brl_cross": {
       "pair": "PEN-BRL",
@@ -680,8 +676,7 @@
       "prev_date": "2026-12-22",
       "change_abs": -0.0044,
       "change_pct": -0.2712,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     },
     "pen_clp_cross": {
       "pair": "PEN-CLP",
@@ -702,8 +697,7 @@
       "prev_date": "2026-12-22",
       "change_abs": 1.3182,
       "change_pct": 0.4551,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     },
     "pen_uyu_cross": {
       "pair": "PEN-UYU",
@@ -724,8 +718,7 @@
       "prev_date": "2026-12-22",
       "change_abs": -0.0445,
       "change_pct": -0.3747,
-      "status": "error:provider",
-      "error": "insumo degradado: usd_pen_interbank (error:provider)"
+      "status": "ok"
     }
   }
 }
