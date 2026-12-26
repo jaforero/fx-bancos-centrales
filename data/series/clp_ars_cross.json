@@ -13,7 +13,7 @@
     "usd_clp_obs_mkt"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-25",
+  "last_date": "2026-12-26",
   "last_official_date": "2026-12-24",
   "observations": [
     {"date": "2020-01-02", "value": 0.079362, "filled": false},
@@ -2565,6 +2565,7 @@
     {"date": "2026-12-22", "value": 1.610204, "filled": false},
     {"date": "2026-12-23", "value": 1.601908, "filled": false},
     {"date": "2026-12-24", "value": 1.605555, "filled": false},
-    {"date": "2026-12-25", "value": 1.605555, "filled": true}
+    {"date": "2026-12-25", "value": 1.605555, "filled": true},
+    {"date": "2026-12-26", "value": 1.605555, "filled": true}
   ]
 }
