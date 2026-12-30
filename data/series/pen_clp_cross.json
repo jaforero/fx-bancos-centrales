@@ -13,8 +13,8 @@
     "usd_pen_interbank"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-28",
-  "last_official_date": "2026-12-23",
+  "last_date": "2026-12-29",
+  "last_official_date": "2026-12-28",
   "observations": [
     {"date": "2020-01-02", "value": 228.3159, "filled": false},
     {"date": "2020-01-03", "value": 229.0127, "filled": false},
@@ -2564,10 +2564,11 @@
     {"date": "2026-12-21", "value": 289.2444, "filled": false},
     {"date": "2026-12-22", "value": 289.6357, "filled": false},
     {"date": "2026-12-23", "value": 290.9539, "filled": false},
-    {"date": "2026-12-24", "value": 290.4189, "filled": true},
-    {"date": "2026-12-25", "value": 290.4189, "filled": true},
-    {"date": "2026-12-26", "value": 290.4189, "filled": true},
-    {"date": "2026-12-27", "value": 290.4189, "filled": true},
-    {"date": "2026-12-28", "value": 291.5889, "filled": true}
+    {"date": "2026-12-24", "value": 290.7397, "filled": false},
+    {"date": "2026-12-25", "value": 290.7397, "filled": true},
+    {"date": "2026-12-26", "value": 290.7397, "filled": true},
+    {"date": "2026-12-27", "value": 290.7397, "filled": true},
+    {"date": "2026-12-28", "value": 291.3389, "filled": false},
+    {"date": "2026-12-29", "value": 292.1049, "filled": true}
   ]
 }
