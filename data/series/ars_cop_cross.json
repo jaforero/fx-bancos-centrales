@@ -13,7 +13,7 @@
     "usd_ars_a3500"
   ],
   "first_date": "2020-01-02",
-  "last_date": "2026-12-30",
+  "last_date": "2026-12-31",
   "last_official_date": "2026-12-30",
   "observations": [
     {"date": "2020-01-02", "value": 54.4485, "filled": false},
@@ -2570,6 +2570,7 @@
     {"date": "2026-12-27", "value": 2.0778, "filled": true},
     {"date": "2026-12-28", "value": 2.0901, "filled": false},
     {"date": "2026-12-29", "value": 2.098, "filled": false},
-    {"date": "2026-12-30", "value": 2.1283, "filled": false}
+    {"date": "2026-12-30", "value": 2.1283, "filled": false},
+    {"date": "2026-12-31", "value": 2.1283, "filled": true}
   ]
 }

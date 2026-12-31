@@ -2576,6 +2576,7 @@
     {"date": "2026-12-28", "value": 1015.18, "filled": false},
     {"date": "2026-12-29", "value": 1019.27, "filled": false},
     {"date": "2026-12-30", "value": 1021.95, "filled": false},
+    {"date": "2026-12-31", "value": 1021.95, "filled": true},
     {"date": "2027-01-04", "value": 1025.86, "filled": false}
   ]
 }
