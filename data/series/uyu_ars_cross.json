@@ -14,7 +14,7 @@
   ],
   "first_date": "2020-01-02",
   "last_date": "2026-12-30",
-  "last_official_date": "2026-12-29",
+  "last_official_date": "2026-12-30",
   "observations": [
     {"date": "2020-01-02", "value": 1.6104, "filled": false},
     {"date": "2020-01-03", "value": 1.605, "filled": false},
@@ -2570,6 +2570,6 @@
     {"date": "2026-12-27", "value": 39.4656, "filled": true},
     {"date": "2026-12-28", "value": 39.4176, "filled": false},
     {"date": "2026-12-29", "value": 39.3134, "filled": false},
-    {"date": "2026-12-30", "value": 39.3134, "filled": true}
+    {"date": "2026-12-30", "value": 39.3964, "filled": false}
   ]
 }
