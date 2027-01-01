@@ -5572,7 +5572,7 @@ coverage:
   provider_count: 8
   date_range:
     first: "2020-01-01"
-    last: "2027-01-04"
+    last: "2027-01-05"
   status_counts:
     "error:provider": 7
     ok: 24
@@ -5581,17 +5581,17 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1760
-      filled_observations: 796
+      official_observations: 1761
+      filled_observations: 795
     - id: "usd_mxn_liq"
       status: "ok"
       first_date: "2020-01-01"
-      last_date: "2027-01-04"
-      last_official_date: "2027-01-04"
-      observations: 2561
-      official_observations: 2561
+      last_date: "2027-01-05"
+      last_official_date: "2027-01-05"
+      observations: 2562
+      official_observations: 2562
       filled_observations: 0
     - id: "usd_cop_trm"
       status: "ok"
@@ -5613,18 +5613,18 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1698
-      filled_observations: 858
+      official_observations: 1699
+      filled_observations: 857
     - id: "usd_brl_ptax"
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1755
-      filled_observations: 801
+      official_observations: 1756
+      filled_observations: 800
     - id: "usd_clp_obs"
       status: "ok"
       first_date: "2020-01-02"
@@ -5653,10 +5653,10 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1744
-      filled_observations: 812
+      official_observations: 1745
+      filled_observations: 811
     - id: "mxn_cop_cross"
       status: "ok"
       first_date: "2020-01-02"
@@ -5669,10 +5669,10 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1664
-      filled_observations: 892
+      official_observations: 1665
+      filled_observations: 891
     - id: "ars_cop_cross"
       status: "ok"
       first_date: "2020-01-02"
@@ -5685,10 +5685,10 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1717
-      filled_observations: 839
+      official_observations: 1718
+      filled_observations: 838
     - id: "brl_cop_cross"
       status: "ok"
       first_date: "2020-01-02"
@@ -5701,10 +5701,10 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-30"
+      last_official_date: "2026-12-31"
       observations: 2556
-      official_observations: 1665
-      filled_observations: 891
+      official_observations: 1666
+      filled_observations: 890
     - id: "mxn_clp_cross"
       status: "ok"
       first_date: "2020-01-02"
@@ -5781,47 +5781,47 @@ coverage:
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1707
-      filled_observations: 849
+      official_observations: 1708
+      filled_observations: 848
     - id: "pen_cop_cross"
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1614
-      filled_observations: 942
+      official_observations: 1615
+      filled_observations: 941
     - id: "pen_ars_cross"
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1653
-      filled_observations: 903
+      official_observations: 1654
+      filled_observations: 902
     - id: "pen_brl_cross"
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1695
-      filled_observations: 861
+      official_observations: 1696
+      filled_observations: 860
     - id: "pen_clp_cross"
       status: "ok"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1698
-      filled_observations: 858
+      official_observations: 1699
+      filled_observations: 857
     - id: "pen_uyu_cross"
       status: "error:provider"
       first_date: "2020-01-02"
       last_date: "2026-12-31"
-      last_official_date: "2026-12-29"
+      last_official_date: "2026-12-30"
       observations: 2556
-      official_observations: 1688
-      filled_observations: 868
+      official_observations: 1689
+      filled_observations: 867

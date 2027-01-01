@@ -1,10 +1,10 @@
 {
   "schema_version": "1.2.0",
   "config_version": "1.10.0",
-  "generated_at": "2026-12-31T07:36:13+00:00",
+  "generated_at": "2027-01-01T00:54:55+00:00",
   "as_of": "2026-12-31",
   "overall_status": "degraded",
-  "data_hash": "bdc3ca155992ba11eaca75f706df5a084511a4e8f426112fe2e88ccb2c241a8e",
+  "data_hash": "ad1fca8f515b3234d830ef50f235fe00402f7ce678d461a6e88189992cb63e29",
   "series_status": {
     "ars_cop_cross": "ok",
     "brl_ars_cross": "ok",
